@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quran Lite</string>
+    <string name="channel_name">التشغيل</string>
+    <string name="pick_files">اختيار الملفات</string>
+    <string name="pick_folder">اختيار مجلد كامل</string>
+    <string name="pick_some">اختيار ملفات محددة</string>
+    <string name="no_audio">لا توجد ملفات صوتية</string>
+    <string name="no_file">لم يتم اختيار ملف</string>
+    <string name="cannot_play">تعذّر تشغيل الملف</string>
+    <string name="play">تشغيل</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="next">التالي</string>
+    <string name="prev">السابق</string>
+    <string name="repeat">التكرار</string>
+    <string name="custom">يدوي</string>
+    <string name="repeat_custom_title">عدد مرات التكرار</string>
+    <string name="repeat_hint">مثال: 7</string>
+    <string name="repeat_left">المتبقي: %1$d من %2$d</string>
+    <string name="repeat_infinite_status">تكرار مستمر</string>
+</resources>

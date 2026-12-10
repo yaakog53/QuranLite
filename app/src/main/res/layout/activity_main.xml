@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layoutDirection="rtl"
+    android:background="@color/bg"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tvName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:textColor="@android:color/white"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:text="@string/no_file" />
+
+    <SeekBar
+        android:id="@+id/seek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layoutDirection="ltr"
+        android:paddingVertical="8dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layoutDirection="ltr"
+        android:paddingHorizontal="16dp">
+        <TextView android:id="@+id/tvPos" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="14sp"
+            android:text="00:00 / 00:00" />
+        <TextView android:id="@+id/tvRemain" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:textColor="@color/muted" android:textSize="14sp"
+            android:text="-00:00" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="center"
+        android:layoutDirection="ltr">
+        <ImageButton android:id="@+id/btnPrev" android:layout_width="64dp" android:layout_height="64dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_prev" android:scaleType="centerInside"
+            android:contentDescription="@string/prev" />
+        <ImageButton android:id="@+id/btnPlay" android:layout_width="80dp" android:layout_height="80dp"
+            android:layout_marginHorizontal="24dp" android:background="@drawable/bg_circle"
+            android:src="@drawable/ic_play" android:scaleType="centerInside"
+            android:contentDescription="@string/play" />
+        <ImageButton android:id="@+id/btnNext" android:layout_width="64dp" android:layout_height="64dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:src="@drawable/ic_next" android:scaleType="centerInside"
+            android:contentDescription="@string/next" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/repeat"
+        android:textColor="@color/muted"
+        android:textSize="14sp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:scrollbars="none">
+        <LinearLayout android:id="@+id/chips" android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <TextView style="@style/Chip" android:text="1×" />
+            <TextView style="@style/Chip" android:text="2×" />
+            <TextView style="@style/Chip" android:text="3×" />
+            <TextView style="@style/Chip" android:text="5×" />
+            <TextView style="@style/Chip" android:text="10×" />
+            <TextView style="@style/Chip" android:text="∞" />
+            <TextView style="@style/Chip" android:text="@string/custom" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <TextView
+        android:id="@+id/tvRepeat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center"
+        android:textColor="@color/green"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnPick"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/bg_button"
+        android:text="@string/pick_files"
+        android:textColor="@android:color/white"
+        android:textSize="17sp"
+        android:stateListAnimator="@null" />
+
+    <ListView
+        android:id="@+id/list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"
+        android:divider="@color/line"
+        android:dividerHeight="1dp" />
+</LinearLayout>
